@@ -1,0 +1,8 @@
+{
+  "grid_shape": [
+    31,
+    11
+  ],
+  "use_total_variance": false,
+  "n_components": 24
+}
